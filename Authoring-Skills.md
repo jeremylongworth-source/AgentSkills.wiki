@@ -21,24 +21,30 @@ skill-name/
 
 Include:
 
-- YAML frontmatter with `name` and `description`
+- YAML frontmatter with `name`, `description`, and `license: MIT`
 - a concise core workflow
 - domain-specific priorities
 - a deliverable shape or output contract
 - a references section
 - a freshness rule when external facts change quickly
 
-## Naming
+## References, Scripts, and Risk
 
-Use lowercase letters, digits, and hyphens.
+Use references for checklists, rubrics, and stable supporting guidance.
 
-Good names:
+Use scripts only when automation materially improves the skill. Scripts increase install and execution risk, so review permissions, dependencies, network behavior, and filesystem behavior before publishing.
 
-- `qa-test-strategy`
-- `product-analytics-instrumentation`
-- `game-threejs-development`
+For risky skills, run a [skill security audit](Security-and-Governance) and capture findings with the evaluation templates.
 
-Avoid names that are vague, host-bound, or too broad for one skill.
+## Scenario and Proof Coverage
+
+For behavior that matters across releases:
+
+- add a scenario under `tests/scenarios/`
+- add expected routing in `tests/expected-routing.yaml`
+- use before/after reports for meaningful quality changes
+- use skill output scoring when claims need evidence
+- use prompt regression tests when routing or output can drift
 
 ## Quality Bar
 
@@ -50,31 +56,23 @@ A skill is ready when it:
 - has at least one reference checklist
 - avoids generic advice a model already knows
 - includes freshness rules for current docs, legal, platform, model, or API claims
-- validates with the repository checks
+- validates with repository checks
 - appears in routing guidance when globally relevant
-
-## Authoring Pattern
-
-1. Define the user task and the skill boundary.
-2. Write the `description` so an agent can trigger it accurately.
-3. Add the smallest useful workflow.
-4. Add one reference checklist that makes quality review concrete.
-5. Add host adapter metadata.
-6. Validate the skill.
-7. Add routing only if the skill should be globally available.
 
 ## Common Pitfalls
 
 - Writing generic advice instead of a workflow that changes agent behavior.
 - Using a vague `description` that causes poor triggering.
+- Missing `license: MIT`.
 - Missing `agents/openai.yaml`.
 - Missing a reference checklist.
 - Forgetting freshness rules for API, model, legal, platform, or current-doc claims.
 - Putting host-specific setup into portable skill logic.
+- Adding scripts without reviewing install and execution risk.
 
 ## Source Docs
 
-- [Skill authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/authoring-guide.md)
-- [Skill quality bar](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/skill-quality-bar.md)
-- [Validation and release](Validation-and-Release)
-- [Portability](Portability)
+- [Skill authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/authoring-guide.md)
+- [Skill quality bar](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/skill-quality-bar.md)
+- [Evaluation proof layer](Evaluation-Proof-Layer)
+- [Security and governance](Security-and-Governance)

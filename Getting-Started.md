@@ -7,7 +7,7 @@ AgentSkills has two main install paths:
 - Install one atomic skill when you need one focused workflow.
 - Install a skillset when you want a curated bundle for a broader job.
 
-The repository remains the source of truth. This wiki helps you choose the right path quickly.
+The repository tag [`v0.2.0`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0) is the source of truth for this wiki pass.
 
 ## Before You Install
 
@@ -16,6 +16,7 @@ Check that you have:
 - a target agent host, such as Codex, GitHub Copilot, Cursor, Claude Code, or Gemini CLI
 - GitHub CLI 2.90.0 or later if you want to use `gh skill install`
 - a cloned copy of the repository if you want to run local skillset scripts
+- Python on `PATH` for the PowerShell skillset installer
 - enough time to preview the instructions before letting an agent use them
 
 ## Option 1: Install One Skill
@@ -28,19 +29,21 @@ Preview the skill first:
 gh skill preview jeremylongworth-source/AgentSkills game-threejs-development
 ```
 
-Install the skill into your host:
+Install and pin the skill to `v0.2.0`:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope user
+gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope user --pin v0.2.0
 ```
 
-Use the host-specific setup guide if you are installing into a different agent:
+Change `--agent` and `--scope` for your host and install target.
 
-- [Codex setup](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/setup/codex.md)
-- [GitHub Copilot setup](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/setup/github-copilot.md)
-- [Cursor setup](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/setup/cursor.md)
-- [Claude Code setup](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/setup/claude-code.md)
-- [Gemini CLI setup](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/setup/gemini-cli.md)
+Common agent values:
+
+- `codex`
+- `github-copilot`
+- `cursor`
+- `claude-code`
+- `gemini-cli`
 
 ## Option 2: Install a Skillset
 
@@ -58,26 +61,35 @@ Install the skillset:
 .\scripts\install-skillset.ps1 game-dev
 ```
 
-The local PowerShell installer currently targets Codex. For other hosts, use the skillset manifest as a list of skills to install or copy into the host-supported skill location.
+The local PowerShell installer currently targets Codex. For other hosts, use the skillset manifest as a shopping list, then install skills with `gh skill install` or copy them into the host-supported skill location.
+
+## Option 3: Add Project Routing
+
+Project routing tells the agent when to use installed skills.
+
+Use:
+
+- `AGENTS.md` for Codex and hosts that read it
+- `.github/copilot-instructions.md` plus nearest `AGENTS.md` for GitHub Copilot
+- `.cursor/rules/*.mdc` for Cursor-specific project rules
+- `CLAUDE.md` for Claude Code
+- `GEMINI.md` for Gemini CLI
+
+Host starter templates live under [`templates/hosts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/templates/hosts).
 
 ## Pick a First Skillset
 
 If you are unsure where to start:
 
-- Choose `game-dev` for broad game design, implementation, QA, and launch work.
-- Choose `html5-game-publishing` for browser games, Phaser, Three.js, itch.io, and browser QA.
-- Choose `engineering-delivery` for issue planning, PR review, regression checks, release risk, QA, and launch readiness.
-- Choose `frontend-product` for React, Tailwind, UX, accessibility, analytics, QA, and release work.
-- Choose `product-research` for feedback synthesis, PRDs, customer evidence, competitive research, experiments, and analytics.
-- Choose `support-success` for ticket triage, customer replies, escalations, and KB drafts.
-- Choose `revenue-growth` for account research, approved outreach, campaigns, funnel work, pricing, and experiments.
-- Choose `sales-marketing` for GTM, positioning, outbound, lifecycle, paid media, pricing, and launch work.
-- Choose `analytics-finance` for KPI narratives, variance commentary, close checklists, metric definitions, and reviewed reporting.
-- Choose `research-validation` for customer research, competitor research, experiments, analytics, and validation.
-- Choose `llm-skill-authoring` when you are creating or improving reusable agent skills.
+- Choose `game-dev` or `html5-game-publishing` for game work.
+- Choose `executive-command-center`, `founder-fundraising-ir`, `ai-transformation-governance`, `owner-operator-os`, or `operating-cadence` for leadership and operator workflows.
+- Choose `engineering-delivery`, `backend-api`, `devops-cloud-release`, `quality-testing`, `technical-documentation`, or `data-analytics-bi` for engineering, docs, release, and data work.
+- Choose `creator-content-engine` first for creator content, then add the specific creator bundle that matches sponsorship, analytics, monetization, ops, community, reputation, or AI production work.
+- Choose `agentops-evaluation` when you need to prove a skill or bundle improves outputs.
+- Choose `skill-security-audit` before installing or publishing risky skills.
 - Choose `all` only when you intentionally want every included skill and MCP preset.
 
-For more detail, see [Choose a Skillset](Choose-a-Skillset).
+For details, see [Choose a Skillset](Choose-a-Skillset) and [Skillset Catalog](Skillset-Catalog).
 
 ## Verify the Install
 
@@ -86,8 +98,9 @@ After installing:
 1. Restart or reload the agent host if it does not detect new skills immediately.
 2. Ask for a task that clearly matches the installed skill.
 3. Confirm the agent reads the relevant `SKILL.md`.
-4. If the skill does not trigger, check [Troubleshooting](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/troubleshooting.md).
+4. Confirm MCP servers load if the workflow depends on tools.
+5. If the skill does not trigger, check [Troubleshooting](Troubleshooting).
 
 ## Next Step
 
-Choose a skillset, preview it, and run a small task before relying on it for production work.
+Choose the smallest skillset that matches the work, preview it, and run a low-risk task before relying on it for production work.

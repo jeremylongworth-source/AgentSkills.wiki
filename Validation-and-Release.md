@@ -1,106 +1,100 @@
 # Validation and Release
 
-Use this page before publishing changes to skills, skillsets, routing templates, MCP presets, or release docs.
+Use this page before publishing changes to skills, skillsets, routing templates, MCP presets, docs, or release artifacts.
 
-Validation should prove that the repository is internally consistent and safe to publish.
+Validation should prove that the repository is internally consistent, safe to publish, and accurately described.
 
-## Standard Checks
+## Standard Release Gate
 
-Run the standard release gate:
+Run:
 
 ```powershell
 .\scripts\release-check.ps1
 ```
 
-For focused checks, use:
+Useful options:
 
-```powershell
-.\scripts\validate-skills.ps1
-.\scripts\install-skillset.ps1 example-bundle -DryRun
-```
+- `-RepoRoot <path>`: run against an explicit repository root
+- `-GhPath <path>`: use a specific GitHub CLI executable
+- `-SkipPublishDryRun`: skip `gh skill publish --dry-run`, mainly for CI
 
-When README or docs tables need the current skillset list:
+## v0.2 Gate Coverage
 
-```powershell
-.\scripts\list-skillsets.ps1 -Markdown
-```
+`release-check.ps1` should run:
+
+- `git diff --check`
+- skill and skillset validation
+- every skillset install dry run
+- fresh Codex home install smoke test
+- skillset Markdown listing
+- secret scan
+- local path scan
+- `gh skill publish --dry-run`
+- git status summary
+
+GitHub Actions runs the release gate on push, pull request, and manual runs with publish dry-run skipped in CI.
 
 ## Skill Validation
 
-`validate-skills.ps1` should check the skill catalog and related repository contracts.
+`validate-skills.ps1` should check:
 
-Expected checks include:
-
-- official skill validator checks for each skill
-- every skill has `SKILL.md`
-- every skill has `agents/openai.yaml`
-- every skill has `references/`
+- official skill validator checks when available
+- repo-local structural checks when the official validator is unavailable
+- `SKILL.md` exists
+- frontmatter has `name`, `description`, and `license: MIT`
+- `agents/openai.yaml` exists
+- `references/` exists and is non-empty
 - `SKILL.md` includes references
 - `SKILL.md` includes a deliverable shape or output contract
 - scaffold placeholders are removed
 - skillset manifests validate
 - scenario routing expectations validate
 
-## What Validation Should Catch
+## Docs Validation
 
-Checks should catch:
+`validate-docs.py` checks that public docs stay synchronized.
 
-- invalid or missing `SKILL.md` files
-- broken skillset manifest references
-- missing MCP presets or server snippets
-- missing routing templates
-- local paths that should not be published
-- secrets, auth files, caches, logs, and generated build output
+Expected checks include:
 
-## Release Gate
-
-`release-check.ps1` is the standard release gate.
-
-It should run or summarize:
-
-- whitespace checks from `git diff --check`
-- skill validation
-- skillset validation
-- a representative skillset dry run
-- Markdown skillset listing
-- secret scanning
-- local path scanning
-- `gh skill publish --dry-run`
-- git status
-
-If GitHub CLI is not on `PATH`, pass the supported `-GhPath` option where available.
+- README and release docs have current validation counts
+- bundle brief index links resolve
+- evaluation packet and report links resolve
+- release-gate language is present
+- GitHub issue and pull request templates exist
+- CI workflow runs `scripts\release-check.ps1 -SkipPublishDryRun`
 
 ## Scenario Checks
 
-Run scenario checks for affected skillsets when behavior changes.
+`v0.2.0` includes 113 routing scenarios.
 
-Examples:
+Scenario groups cover AgentOps, AI governance, backend, creator workflows, data, DevOps, docs, executive, founder, operating cadence, owner-operator, quality, skill security, support, revenue, product, game/browser, and frontend performance.
 
-- game and browser-game scenarios for `game-dev` or `html5-game-publishing`
-- support scenarios for `support-success`
-- engineering scenarios for `engineering-delivery`
-- product scenarios for `product-research`
-- revenue scenarios for `revenue-growth` or `sales-marketing`
-- analytics and finance scenarios for `analytics-finance`
+Scenario routing must match `tests/expected-routing.yaml` exactly.
 
-## Release Checklist
+## Release Owner Checks
 
-Before publishing:
+Before tagging or publishing:
 
-1. Update or add skills.
-2. Update bundle manifests if skills were added or renamed.
-3. Update routing templates when globally relevant.
-4. Check vendor neutrality for host-specific commands and paths.
-5. Run validation and scenario checks.
-6. Smoke-test at least one representative install into a temporary Codex home.
-7. Confirm README, docs, and repository structure match the files.
-8. Tag the release with a semver tag such as `v0.1.0`.
-9. Publish the GitHub release from the intended tag.
-10. Verify the release page, tag, and default branch point at the intended commit.
+1. Review the final diff and release notes.
+2. Confirm latest CI passed, or record why local validation is being used instead.
+3. Run `scripts/release-check.ps1`.
+4. Confirm `gh skill publish --dry-run` returns `ok`.
+5. Confirm the validation tracker reflects the latest gate.
+6. Confirm no private packets, customer data, secrets, local paths, logs, caches, or generated temp output are included.
+7. Confirm the GitHub release is marked prerelease unless the release owner accepts remaining alpha evidence gaps.
+
+Do not rewrite a bad protected `v*` tag. Fix forward with a patch release.
+
+## Evidence Claims
+
+- Real-input packets are required before promoting high-risk bundles beyond alpha.
+- Cross-platform claims require macOS, Linux, and Windows runs.
+- Fresh-home install claims require smoke-test evidence.
+- Scenario validation does not prove real-world adoption.
 
 ## Source Docs
 
-- [Release process](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/release-process.md)
-- [Skill quality bar](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/skill-quality-bar.md)
-- [Portability](Portability)
-- [Troubleshooting](Troubleshooting)
+- [Release process](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/release-process.md)
+- [Release owner checklist](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/release-owner-checklist.md)
+- [v0.2 validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/v0.2-validation-tracker.md)
+- [Release-v0.2.0](Release-v0.2.0)

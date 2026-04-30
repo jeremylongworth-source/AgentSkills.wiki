@@ -1,29 +1,38 @@
 ## AgentSkills Wiki
 
 - [Home](Home)
+- [v0.2.0 Release](Release-v0.2.0)
 - [Getting Started](Getting-Started)
 - [Choose a Skillset](Choose-a-Skillset)
-- [Host Setup](Host-Setup)
-- [MCP Presets](MCP-Presets)
-- [Portability](Portability)
+- [Skillset Catalog](Skillset-Catalog)
+- [Bundle Briefs](Bundle-Briefs)
+- [Evaluation Proof Layer](Evaluation-Proof-Layer)
 - [Glossary](Glossary)
+
+## Workflow Families
+
+- [Creator Workflows](Creator-Workflows)
+- [Executive and Operator Workflows](Executive-and-Operator-Workflows)
+- [Engineering, Technical, and Data Workflows](Engineering-Technical-and-Data-Workflows)
+- [Security and Governance](Security-and-Governance)
 
 ## Install and Setup
 
+- [Host Setup](Host-Setup)
 - [Compatibility Matrix](Compatibility-Matrix)
+- [MCP Presets](MCP-Presets)
 - [Troubleshooting](Troubleshooting)
-- [Examples](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs/examples)
 
 ## Create and Maintain
 
 - [Authoring Skills](Authoring-Skills)
 - [Authoring Bundles](Authoring-Bundles)
+- [Portability](Portability)
 - [Validation and Release](Validation-and-Release)
-- [Skill Quality Bar](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/skill-quality-bar.md)
 
 ## Repository
 
-- [AgentSkills Repo](https://github.com/jeremylongworth-source/AgentSkills)
-- [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skills)
-- [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skillsets)
-- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs)
+- [AgentSkills v0.2.0](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0)
+- [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/skills)
+- [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/skillsets)
+- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/docs)

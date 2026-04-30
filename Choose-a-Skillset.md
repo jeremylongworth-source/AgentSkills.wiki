@@ -4,252 +4,113 @@ Use this page when you know the kind of work you want an agent to do, but you ar
 
 A skillset is a curated group of atomic skills, MCP presets, and routing instructions. Choose the smallest skillset that matches the work.
 
+For the full table, see [Skillset Catalog](Skillset-Catalog).
+
 ## Quick Recommendation
 
-- Building or designing games: `game-dev`
-- Publishing browser games: `html5-game-publishing`
-- Planning and reviewing engineering delivery: `engineering-delivery`
-- Shipping frontend product work: `frontend-product`
-- Synthesizing product evidence into specs and decisions: `product-research`
-- Handling support and customer success workflows: `support-success`
-- Running revenue growth workflows: `revenue-growth`
-- Planning sales and marketing work: `sales-marketing`
-- Writing analytics and finance narratives for review: `analytics-finance`
-- Validating ideas with evidence: `research-validation`
-- Creating new skills or improving existing ones: `llm-skill-authoring`
-- Testing the full catalog: `all`
+- Games: `game-dev` or `html5-game-publishing`
+- Frontend product: `frontend-product`
+- Executive operating work: `executive-command-center`
+- Fundraising and investor relations: `founder-fundraising-ir`
+- AI governance and adoption: `ai-transformation-governance`
+- Owner-operator business work: `owner-operator-os`
+- Leadership cadence: `operating-cadence`
+- Engineering delivery: `engineering-delivery`
+- Backend/API design: `backend-api`
+- DevOps and release: `devops-cloud-release`
+- QA and testing: `quality-testing`
+- Technical docs: `technical-documentation`
+- Data and BI: `data-analytics-bi`
+- Product research: `product-research`
+- Revenue growth: `revenue-growth`
+- Support success: `support-success`
+- Analytics and finance reporting: `analytics-finance`
+- Skill evaluation: `agentops-evaluation`
+- Skill security review: `skill-security-audit`
+- Creator workflows: choose one of the eight `creator-*` bundles
+- Broad legacy sales and marketing: `sales-marketing`
+- Broad validation: `research-validation`
+- Skill authoring: `llm-skill-authoring`
+- Full catalog testing: `all`
 
-## `game-dev`
+## Core Builder Bundles
 
-Use `game-dev` for broad game work across design, implementation, assets, audio, publishing, validation, QA, and launch readiness.
+Use these when the work is mostly software, product, or game delivery.
 
-Good fit:
+| Skillset | Use when |
+|---|---|
+| `game-dev` | You need broad game design, implementation, assets, audio, playtesting, QA, and launch support. |
+| `html5-game-publishing` | You are building or publishing browser games with Phaser, Three.js, itch.io, and browser QA. |
+| `frontend-product` | You are shaping or shipping frontend product work with UX, accessibility, analytics, QA, and release concerns. |
+| `engineering-delivery` | You need issue planning, PR review, regression checks, release risk, QA, and launch readiness. |
+| `backend-api` | You need API contracts, schemas, auth flows, service boundaries, error contracts, rate limits, API docs, or backend test plans. |
+| `devops-cloud-release` | You need deployment, CI, containers, config, rollback, cloud cost, production readiness, or release gates. |
+| `quality-testing` | You need unit, integration, E2E, bug reproduction, QA matrices, accessibility tests, performance tests, or regression checks. |
+| `technical-documentation` | You need READMEs, API docs, release notes, changelogs, architecture docs, migration guides, onboarding, or tutorials. |
+| `data-analytics-bi` | You need metric definitions, dashboards, cohorts, funnels, retention, SQL analysis plans, experiments, or analytics instrumentation. |
 
-- 3D gameplay systems
-- Three.js browser games
-- Phaser 2D games
-- level, quest, story, and UI design
-- sprites, models, characters, audio, and cutscenes
-- multiplayer and social systems
-- playtesting, accessibility, analytics, QA, and release planning
+## Business and Operator Bundles
 
-Install:
+Use these when the work is business-facing and should usually stay draft-first or read-first.
 
-```powershell
-.\scripts\install-skillset.ps1 game-dev
-```
+| Skillset | Use when |
+|---|---|
+| `executive-command-center` | You need weekly executive briefs, decision memos, risk registers, action tracking, metrics, and follow-through. |
+| `founder-fundraising-ir` | You need investor updates, fundraising narrative, pitch deck structure, data room readiness, or diligence responses. |
+| `ai-transformation-governance` | You need AI use-case portfolios, pilot selection, AI risk registers, vendor evaluation, governance, adoption, or pilot-to-scale planning. |
+| `owner-operator-os` | You need owner dashboards, cash-flow triage, pricing and margin review, vendor negotiation, or operations bottleneck review. |
+| `operating-cadence` | You need weekly leadership meetings, OKR reviews, decision registers, escalation tracking, MBRs, or quarterly planning. |
+| `support-success` | You need ticket triage, safe reply drafts, escalation packs, KB drafts, customer evidence, or support metrics. |
+| `product-research` | You need feedback synthesis, PRDs, customer evidence, competitive research, experiments, analytics, or product decisions. |
+| `revenue-growth` | You need positioning, account research, approved outreach, sales conversion, campaigns, lifecycle, pricing, analytics, or experiments. |
+| `analytics-finance` | You need KPI narratives, variance commentary, close checklists, metric definitions, data quality, or reviewed reporting. |
+| `sales-marketing` | You want the broader legacy sales, marketing, research, growth, lifecycle, analytics, pricing, and launch bundle. |
+| `research-validation` | You need broad customer research, competitive research, experimentation, analytics, playtesting, or validation. |
 
-## `html5-game-publishing`
+## Proof, Trust, and Skill Authoring
 
-Use `html5-game-publishing` for browser-playable games and itch.io publishing workflows.
+Use these when the object of work is an agent skill, an evaluation, or an install/publish review.
 
-Good fit:
+| Skillset | Use when |
+|---|---|
+| `agentops-evaluation` | You need skill benchmarks, route scenarios, before/after reports, acceptance criteria mapping, prompt regression testing, output scoring, or context overhead review. |
+| `skill-security-audit` | You need review-only security checks before installing or publishing a skill, including threat models, prompt injection, data exfiltration, scripts, supply chain, secrets, and safe install recommendations. |
+| `llm-skill-authoring` | You are creating or improving reusable agent skills. |
 
-- Phaser games
-- Three.js games
-- sprite and UI polish
-- browser QA
-- itch.io packaging
-- accessibility, analytics, QA, and release readiness
+## Creator Bundles
 
-Install:
+Start with the bundle that matches the actual creator job.
 
-```powershell
-.\scripts\install-skillset.ps1 html5-game-publishing
-```
+| Skillset | Use when |
+|---|---|
+| `creator-content-engine` | You need content pillars, short-form hooks, video scripts, thumbnail/title briefs, captions, calendars, repurposing, newsletters, podcasts, or publishing checks. |
+| `creator-brand-deals` | You need brand pitches, media kits, sponsorship packages, rate cards, campaign proposals, usage-rights review, negotiation prep, deliverable tracking, recaps, or renewals. |
+| `creator-analytics-reporting` | You need sponsor performance reports, content performance reviews, audience growth, affiliate reporting, content experiments, dashboards, attribution, or instrumentation. |
+| `creator-monetization` | You need offer ladders, owned-product launches, pricing, merch margin review, memberships, paid communities, affiliates, dashboards, or validation. |
+| `creator-business-ops` | You need weekly ops reviews, sponsor pipeline hygiene, invoice readiness, production ops, contractor handoffs, asset checklists, SOPs, or operating dashboards. |
+| `creator-community` | You need comment and DM triage, moderation review, audience feedback synthesis, polls, engagement planning, event prompts, or reviewed replies. |
+| `creator-reputation-risk` | You need sponsored disclosure checks, AI labeling, rights and copyright risk, platform-policy uncertainty, brand safety, controversy response briefs, or hold/revise/go recommendations. |
+| `creator-ai-production` | You need provider-neutral AI content briefs, image/video/audio prompt packs, synthetic character bibles, voiceover planning, provenance, disclosure, rights, or human-review gates. |
 
-Choose `game-dev` instead if you also need broad game design, 3D asset planning, multiplayer, story, music, or cinematic work.
+## Install Examples
 
-## `engineering-delivery`
-
-Use `engineering-delivery` for issue planning, PR review, regression checks, release risk, QA, and launch readiness.
-
-Good fit:
-
-- turning issues into scoped implementation plans
-- reviewing pull requests for defects and missing tests
-- checking regression risk before release
-- summarizing release risk and readiness
-- writing concise engineering handoff notes
-
-Install:
-
-```powershell
-.\scripts\install-skillset.ps1 engineering-delivery
-```
-
-## `frontend-product`
-
-Use `frontend-product` for product-facing frontend work.
-
-Good fit:
-
-- product shaping before implementation
-- React and Next.js performance
-- Tailwind design systems
-- visual UI and UX audits
-- accessibility reviews
-- analytics instrumentation
-- QA and release planning
-
-Install:
-
-```powershell
-.\scripts\install-skillset.ps1 frontend-product
-```
-
-## `product-research`
-
-Use `product-research` for product discovery, evidence synthesis, PRDs, and product decision support.
-
-Good fit:
-
-- synthesizing feedback into themes and opportunities
-- writing or reviewing product specs
-- customer research and demand validation
-- competitive research
-- experiments and analytics planning
-- turning evidence into concise product recommendations
-
-Install:
+Install a local Codex skillset:
 
 ```powershell
-.\scripts\install-skillset.ps1 product-research
+.\scripts\install-skillset.ps1 executive-command-center
 ```
 
-## `support-success`
-
-Use `support-success` for support and customer success operations.
-
-Good fit:
-
-- support ticket triage
-- safe customer reply drafts
-- escalation summaries
-- knowledge base articles from resolved issues
-- customer evidence and support metrics
-
-Install:
+Preview before writing:
 
 ```powershell
-.\scripts\install-skillset.ps1 support-success
+.\scripts\install-skillset.ps1 creator-reputation-risk -DryRun
 ```
 
-## `sales-marketing`
-
-Use `sales-marketing` for revenue, GTM, positioning, lifecycle, paid acquisition, and launch work.
-
-Good fit:
-
-- GTM plans
-- ICP and positioning work
-- sales pipeline and enablement
-- prospecting and outbound
-- SEO, paid media, lifecycle email, and ABM
-- pricing, experimentation, analytics, QA, and release readiness
-
-Install:
+Install one skill for another host:
 
 ```powershell
-.\scripts\install-skillset.ps1 sales-marketing
+gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent github-copilot --scope project --pin v0.2.0
 ```
-
-## `revenue-growth`
-
-Use `revenue-growth` for revenue workflows that combine strategy, account research, approved outreach, campaigns, lifecycle, pricing, analytics, and experiments.
-
-Good fit:
-
-- account research and ABM planning
-- positioning and campaign briefs
-- approved prospecting and outreach workflows
-- sales conversion support
-- lifecycle, paid media, pricing, and attribution planning
-- experiment-backed revenue recommendations
-
-Install:
-
-```powershell
-.\scripts\install-skillset.ps1 revenue-growth
-```
-
-Choose `sales-marketing` if you want the broader legacy sales and marketing bundle. Choose `revenue-growth` for a more focused growth workflow.
-
-## `analytics-finance`
-
-Use `analytics-finance` for read-first analytics and finance workflows that need reviewed, evidence-grounded reporting.
-
-Good fit:
-
-- KPI narratives
-- variance commentary
-- finance close checklists
-- metric definitions
-- data quality checks
-- pricing, attribution, and experiment context for reporting
-
-Install:
-
-```powershell
-.\scripts\install-skillset.ps1 analytics-finance
-```
-
-## `research-validation`
-
-Use `research-validation` when decisions need evidence before implementation.
-
-Good fit:
-
-- customer interviews and demand validation
-- competitive research
-- product experiments
-- product analytics
-- game playtesting
-- marketing attribution analysis
-- concise research summaries
-
-Install:
-
-```powershell
-.\scripts\install-skillset.ps1 research-validation
-```
-
-## `llm-skill-authoring`
-
-Use `llm-skill-authoring` when you are creating, testing, or improving reusable agent skills.
-
-Good fit:
-
-- writing new `SKILL.md` files
-- creating skill references and checklists
-- evaluating whether a skill triggers correctly
-- improving skill quality
-- keeping instructions portable across hosts
-
-Install:
-
-```powershell
-.\scripts\install-skillset.ps1 llm-skill-authoring
-```
-
-## `all`
-
-Use `all` when you intentionally want the full catalog.
-
-Good fit:
-
-- repository maintainers
-- broad local testing
-- validating routing across many domains
-- experimenting with the full AgentSkills portfolio
-
-Install:
-
-```powershell
-.\scripts\install-skillset.ps1 all
-```
-
-Do not use `all` as the default for a focused project. Smaller skillsets make routing easier to inspect.
 
 ## If You Are Still Unsure
 

@@ -19,19 +19,52 @@ MCP presets are portable tool-group definitions. They name which MCP server snip
 - `playwright`: browser automation and screenshots
 - `chrome-devtools`: Chrome DevTools inspection
 
-## Codex vs Other Hosts
+## Security Note
 
-The server snippets under `mcp/servers/` are currently Codex TOML.
+Package-based snippets that use `npx` may download and execute third-party package code when the host starts that MCP server.
 
-Use them directly for Codex `config.toml`. For Cursor, Claude Code, Gemini CLI, and other hosts, translate the same server name, command, args, environment variables, and URL into that host's MCP format.
+Before enabling MCP servers in sensitive workspaces:
 
-Do not paste Codex TOML directly into another host's JSON or CLI-based MCP config.
+- review the server package
+- pin package versions in controlled environments
+- avoid enabling unnecessary servers
+- keep secrets out of tool scopes
+- document approval requirements for high-risk tools
 
-## Windows Notes
+## Codex Example
 
-Codex snippets use `npx.cmd` on Windows for package-based MCP servers. This avoids PowerShell execution-policy problems with `.ps1` shims.
+Codex snippets are TOML for `config.toml`.
 
-Claude Code on native Windows may need a command wrapper such as:
+```toml
+[mcp_servers.context7]
+command = "npx.cmd"
+args = ["-y", "@upstash/context7-mcp"]
+```
+
+## Cursor Example
+
+Cursor uses JSON.
+
+```json
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    }
+  }
+}
+```
+
+## Gemini CLI Example
+
+```powershell
+gemini mcp add context7 npx -y @upstash/context7-mcp
+```
+
+## Claude Code on Windows
+
+Claude Code on native Windows may need a command wrapper for `npx` based servers:
 
 ```powershell
 claude mcp add context7 -- cmd /c npx -y @upstash/context7-mcp
@@ -39,16 +72,12 @@ claude mcp add context7 -- cmd /c npx -y @upstash/context7-mcp
 
 ## Verify MCP Setup
 
-Verification depends on the host:
+Ask the host to list configured MCP servers or run a prompt that requires the server, such as current framework documentation lookup or browser screenshot inspection.
 
-- In Codex, check the configured MCP servers in `config.toml` and run a task that needs the tool.
-- In Cursor, use the host's MCP server list or status command.
-- In Claude Code and Gemini CLI, use the host's MCP command or settings view.
-
-If the host cannot load a server, check command paths, JSON/TOML format, environment variables, and Windows shell wrappers.
+If the host cannot load a server, check command paths, JSON/TOML format, environment variables, URLs, and Windows shell wrappers.
 
 ## Source Docs
 
-- [MCP setup](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/mcp-setup.md)
-- [MCP preset examples](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/examples/mcp-presets.md)
-- [Troubleshooting](Troubleshooting)
+- [MCP setup](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/mcp-setup.md)
+- [MCP preset examples](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/examples/mcp-presets.md)
+- [Security and governance](Security-and-Governance)

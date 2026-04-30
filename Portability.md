@@ -28,6 +28,25 @@ Put host-specific setup in:
 
 Host adapters can name paths, commands, and config formats that only apply to one tool.
 
+## Context Templates
+
+`v0.2.0` includes context template packs under `templates/context/`.
+
+Examples:
+
+- `ai-transformation`
+- `analytics-finance`
+- `engineering`
+- `executive`
+- `fundraising`
+- `operating-cadence`
+- `owner-operator`
+- `product`
+- `revenue`
+- `support`
+
+Context templates help users supply project facts without hard-coding private details into portable skill instructions.
+
 ## Documentation Pattern
 
 Keep the portable instruction near the host-specific instruction.
@@ -72,6 +91,6 @@ Avoid:
 
 ## Source Docs
 
-- [Vendor neutrality](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/vendor-neutrality.md)
+- [Vendor neutrality](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/vendor-neutrality.md)
 - [Compatibility matrix](Compatibility-Matrix)
 - [MCP presets](MCP-Presets)

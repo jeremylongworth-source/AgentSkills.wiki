@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Use this page when setup, MCP loading, skill triggering, or validation fails.
+Use this page when setup, MCP loading, skill triggering, validation, or release checks fail.
 
 Start with the symptom. Then check the smallest likely cause.
 
@@ -34,20 +34,37 @@ Check the common Windows install path:
 & 'C:\Program Files\GitHub CLI\gh.exe' --version
 ```
 
-If needed, pass the explicit path to scripts that support it.
+Pass the explicit path to the release check:
 
-## MCP Server Does Not Load
+```powershell
+.\scripts\release-check.ps1 -GhPath 'C:\Program Files\GitHub CLI\gh.exe'
+```
+
+## Windows `npx` MCP Servers Fail
+
+Codex snippets use `npx.cmd` on Windows to avoid PowerShell execution-policy issues with `.ps1` shims.
+
+Claude Code on native Windows usually needs a command wrapper:
+
+```powershell
+claude mcp add context7 -- cmd /c npx -y @upstash/context7-mcp
+```
+
+Other hosts may prefer `npx` or a full executable path depending on how they start subprocesses.
+
+## MCP Config Does Not Load
 
 Likely causes:
 
-- Codex TOML was pasted into a host that expects JSON.
+- Codex TOML was pasted into Cursor, Claude Code, or Gemini CLI config.
+- JSON shape differs from the target host's MCP schema.
 - `npx` or `npx.cmd` is not available on `PATH`.
-- A native Windows host needs a `cmd /c npx ...` wrapper.
 - environment variables or server arguments were not translated.
+- a native Windows host needs a `cmd /c npx ...` wrapper.
 
 See [MCP Presets](MCP-Presets).
 
-## Skill Does Not Trigger
+## A Skill Does Not Trigger
 
 Check:
 
@@ -96,8 +113,22 @@ Check:
 
 Scenario checks are strict by design. They protect routing behavior from drift.
 
+## Release Gate Fails
+
+Use the failure name from `release-check.ps1`.
+
+Common causes:
+
+- a skillset references a missing skill
+- a bundle brief index is stale
+- README or release counts drifted
+- `all` does not include every skill
+- a secret or local path scan found a match
+- GitHub CLI is missing or not on `PATH`
+- `gh skill publish --dry-run` failed
+
 ## Source Docs
 
-- [Troubleshooting doc](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/troubleshooting.md)
-- [Host setup](Host-Setup)
+- [Troubleshooting doc](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/troubleshooting.md)
 - [Validation and release](Validation-and-Release)
+- [MCP presets](MCP-Presets)

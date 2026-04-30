@@ -2,33 +2,45 @@
 
 Use this page when AgentSkills terms are unclear.
 
+## Adapter Metadata
+
+Host-specific metadata that helps a host display, wire, or load a skill. In this repository, `skills/*/agents/openai.yaml` is adapter metadata.
+
 ## Agent Host
 
-The AI coding environment that reads and uses skills.
+The AI coding environment that reads and uses skills. Examples include Codex, GitHub Copilot, Cursor, Claude Code, and Gemini CLI.
 
-Examples include Codex, GitHub Copilot, Cursor, Claude Code, and Gemini CLI.
+## Alpha Bundle
+
+A bundle included for scenario-tested alpha use. Alpha bundles need real or anonymized input packet evidence before they should be described as proven workflows.
 
 ## Atomic Skill
 
-A focused, reusable instruction package for one kind of work.
+A focused, reusable instruction package for one kind of work. Each atomic skill lives under `skills/<skill-name>/` and includes `SKILL.md`.
 
-In this repository, each atomic skill lives under `skills/<skill-name>/` and includes a `SKILL.md` file. Many skills also include reference checklists, scripts, or host adapter metadata.
+## Before/After Report
 
-## Bundle
+An evaluation artifact comparing baseline output against skill-enabled output.
 
-Another name for a skillset. Use `skillset` when referring to the manifest files in this repository.
+## Bundle Brief
 
-## Host Adapter
+A document under `docs/bundles/` that defines the target user, workflow, safety rules, context templates, pilot metrics, and acceptance criteria for a role-based bundle.
 
-Host-specific files or setup steps that help a particular agent host consume the portable skill content.
+## Context Template
 
-Examples include:
+A starter file under `templates/context/` that helps users provide project-specific facts safely and consistently.
 
-- `skills/*/agents/openai.yaml`
-- `agents/AGENTS.*.md`
-- files under `templates/hosts/`
-- setup guides under `docs/setup/`
-- installer scripts under `scripts/`
+## Expected Routing
+
+The skill or skill sequence a scenario should trigger. Expected routing lives in `tests/expected-routing.yaml`.
+
+## Fresh Codex Home Smoke Test
+
+A release check that installs representative skillsets into a temporary clean Codex home to prove install behavior outside a developer's normal environment.
+
+## Host Wrapper
+
+A thin host-specific instruction file such as `CLAUDE.md`, `GEMINI.md`, Cursor rules, or Copilot instructions that points back to portable routing guidance.
 
 ## MCP
 
@@ -36,76 +48,88 @@ Model Context Protocol. AgentSkills uses MCP presets to describe tool groups tha
 
 ## MCP Preset
 
-A reusable group of MCP server snippets.
+A reusable group of MCP server snippets, such as `docs-research`, `browser-qa`, or `full`.
 
-Examples in this repository include:
+## MCP Server Snippet
 
-- `docs-research` for documentation and API research
-- `browser-qa` for browser automation, screenshots, and inspection
-- `full` for broad workflows that need the available MCP tool groups
+A host-specific MCP server config fragment. In `v0.2.0`, snippets under `mcp/servers/` are Codex TOML.
 
-## Official Skill Validator
+## Pilot Metric
 
-The validator used by the repository to check skill structure and metadata before release.
+A lightweight measure used to decide whether a bundle is useful enough to keep, revise, defer, merge, split, or retire.
 
 ## Portable Core
 
-The part of AgentSkills that should stay useful across agent hosts.
+The part of AgentSkills that should stay useful across agent hosts: `SKILL.md`, references, scripts, skillset manifests, and MCP presets.
 
-The portable core includes:
+## Prerelease
 
-- `skills/*/SKILL.md`
-- `skills/*/references/`
-- `skills/*/scripts/`
-- `skillsets/*.yaml`
-- `mcp/presets/*.toml`
+A release state used when the release is public but still carries alpha or evidence-boundary caveats.
 
 ## Project Instructions
 
 Host-readable guidance placed in a project so an agent knows how to route requests.
 
-Examples include `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, Cursor rules, and GitHub Copilot instructions.
+## Proof Packet
+
+A public-safe or real-input packet used to evaluate whether a skill or bundle improves a concrete artifact.
+
+## Publish Dry Run
+
+`gh skill publish --dry-run`, used to check publish readiness without publishing.
+
+## Quality Rubric
+
+The rubric used to score skill or bundle outputs during evaluation.
+
+## Real-Input Packet
+
+An anonymized or private-local packet based on realistic source material, used to test whether a skillset works beyond synthetic scenarios.
 
 ## Reference Checklist
 
 A supporting Markdown file that gives a skill a concrete quality bar.
 
-Checklists keep skills from becoming generic advice and make reviews easier.
-
 ## Release Gate
 
-The set of checks that should pass before a public release.
+The set of checks that should pass before a public release. In this repository, `scripts/release-check.ps1` is the standard release gate.
 
-In this repository, `scripts/release-check.ps1` is the standard release gate.
+## Route Coverage
+
+The set of scenarios that prove agent routing selects the intended skills.
 
 ## Routing Template
 
-An instruction file that tells an agent when to use each skill.
+An instruction file under `agents/` that tells an agent when to use each skill.
 
-In this repository, routing templates live under `agents/`.
+## Safe Install Recommendation
+
+A security-review outcome that says whether a skill or MCP setup is safe to install, needs changes, should be scoped, or should be blocked.
+
+## Scenario Test
+
+A Markdown task example under `tests/scenarios/` with expected routing behavior.
+
+## Security Review
+
+A review of prompt-injection, data exfiltration, scripts, secrets, dependencies, MCP scope, and safe-install behavior.
 
 ## Skill Description
 
-The `description` field in a skill's frontmatter.
-
-The description should make the skill easy for an agent to trigger when the user's request matches the skill's scope.
+The `description` field in a skill's frontmatter. It should make the skill easy for an agent to trigger when the user's request matches the skill's scope.
 
 ## Skillset
 
 A curated multi-skill bundle defined by a YAML manifest under `skillsets/`.
 
-A skillset can include:
+## Skillset Alias
 
-- ordered skills
-- MCP presets
-- a routing template
-
-## Scenario Test
-
-A Markdown task example under `tests/scenarios/` with expected routing behavior defined in `tests/expected-routing.yaml`.
+A user-facing mapping from a broad request to an existing canonical skillset instead of creating a new bundle.
 
 ## Source of Truth
 
-The repository content that should be treated as authoritative.
+The repository content that should be treated as authoritative. This wiki is a guide and navigation layer.
 
-The wiki is a guide and navigation layer. The source files in the repository define the actual skills, manifests, scripts, and docs.
+## Vendor Neutrality
+
+The principle that portable skill logic should not depend on one host, vendor, command, or config format unless that is the skill's explicit scope.

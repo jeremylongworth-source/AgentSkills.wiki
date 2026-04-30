@@ -9,8 +9,9 @@ In AgentSkills, bundles are skillset manifests under `skillsets/`.
 Add a bundle when:
 
 - a recurring workflow spans multiple atomic skills
-- users need a clear install target such as `game-dev` or `support-success`
-- the skills share routing guidance, MCP needs, or validation scenarios
+- users need a clear install target such as `game-dev` or `creator-content-engine`
+- the skills share routing guidance, MCP needs, context templates, or validation scenarios
+- the bundle produces reviewable artifacts
 
 Do not add a bundle for one narrow task. Improve or add an atomic skill instead.
 
@@ -29,10 +30,6 @@ mcp_presets:
 agents_file: agents/AGENTS.full.md
 ```
 
-Use the bundle brief template before adding a new bundle:
-
-- [Bundle brief template](https://github.com/jeremylongworth-source/AgentSkills/blob/main/templates/bundles/bundle-brief.md)
-
 Required fields:
 
 - `name`: must match the filename without `.yaml`
@@ -44,6 +41,15 @@ Optional fields:
 - `mcp_presets`: preset names from `mcp/presets/`
 - `agents_file`: routing template from `agents/`
 
+## Bundle Briefs
+
+Use the bundle brief template before adding a new role-based bundle:
+
+- [Bundle brief template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/templates/bundles/bundle-brief.md)
+- [Expansion proposal map](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/templates/bundles/expansion-proposal-map.md)
+
+Completed briefs live under [`docs/bundles/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/docs/bundles).
+
 ## Skill Order
 
 Order skills by how the agent should usually route work:
@@ -53,27 +59,13 @@ Order skills by how the agent should usually route work:
 3. evidence, research, or analytics skills
 4. QA, accessibility, release, and writing skills
 
-## MCP Presets
-
-Use existing presets when possible:
-
-- `docs-research` for current documentation and API research
-- `browser-qa` for browser screenshots and UI inspection
-- `full` for both
-
-Add a new MCP preset only when no existing preset describes the needed tool group.
-
 ## Routing Templates
 
-Reuse existing routing templates unless the bundle needs distinct routing rules.
+`v0.2.0` includes many per-bundle routing templates under `agents/`.
 
-Common templates:
+Use a dedicated `agents/AGENTS.<bundle>.md` when the bundle needs distinct routing. Reuse `AGENTS.full.md`, `AGENTS.game-dev.md`, or another existing template when a dedicated file would add noise.
 
-- `agents/AGENTS.full.md` for broad product, frontend, research, and authoring bundles
-- `agents/AGENTS.game-dev.md` for game and browser-game bundles
-- `agents/AGENTS.sales-marketing.md` for revenue and GTM bundles
-
-Add a new `agents/AGENTS.<bundle>.md` only when reuse would be noisy or misleading.
+If a host does not read `AGENTS.md`, provide a thin host wrapper such as `CLAUDE.md`, `GEMINI.md`, Cursor rules, or Copilot instructions that points back to the portable routing guidance.
 
 ## Ready Checklist
 
@@ -83,7 +75,9 @@ A bundle is ready when:
 - every listed skill exists and has a valid `SKILL.md`
 - every MCP preset and server snippet exists
 - the routing template exists and matches the workflow
-- a dry-run install shows the expected plan
+- the bundle brief defines user, workflow, safety, context, pilot metrics, and acceptance criteria
+- route coverage scenarios exist for meaningful routing decisions
+- dry-run install shows the expected plan
 - release checks pass
 
 ## Common Pitfalls
@@ -93,10 +87,11 @@ A bundle is ready when:
 - Referencing missing skills, MCP presets, server snippets, or routing templates.
 - Letting README tables drift from actual skillset manifests.
 - Adding a new routing template when an existing one would be clearer.
+- Claiming alpha bundles are proven without real-input packet evidence.
 
 ## Source Docs
 
-- [Bundle authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/bundle-authoring-guide.md)
-- [MCP presets](MCP-Presets)
-- [Validation and release](Validation-and-Release)
-- [Portability](Portability)
+- [Bundle authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/bundle-authoring-guide.md)
+- [Bundle briefs](Bundle-Briefs)
+- [Bundle expansion map](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/bundle-expansion-map.md)
+- [Bundle expansion decisions](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/bundle-expansion-decisions.md)
