@@ -4,6 +4,12 @@ AgentSkills packages portable agent skills, skillsets, MCP presets, and routing 
 
 Use this wiki as the entry point for setup, authoring, validation, and release guidance. The repository content remains the source of truth.
 
+## Wiki Paths
+
+- [Getting Started](Getting-Started): choose an install path and verify the first install
+- [Choose a Skillset](Choose-a-Skillset): pick the smallest bundle that fits the work
+- [Glossary](Glossary): define AgentSkills terms and repository concepts
+
 ## Start Here
 
 1. Choose the workflow you want to support.
