@@ -66,9 +66,13 @@ If you are unsure where to start:
 
 - Choose `game-dev` for broad game design, implementation, QA, and launch work.
 - Choose `html5-game-publishing` for browser games, Phaser, Three.js, itch.io, and browser QA.
+- Choose `engineering-delivery` for issue planning, PR review, regression checks, release risk, QA, and launch readiness.
 - Choose `frontend-product` for React, Tailwind, UX, accessibility, analytics, QA, and release work.
+- Choose `product-research` for feedback synthesis, PRDs, customer evidence, competitive research, experiments, and analytics.
 - Choose `support-success` for ticket triage, customer replies, escalations, and KB drafts.
+- Choose `revenue-growth` for account research, approved outreach, campaigns, funnel work, pricing, and experiments.
 - Choose `sales-marketing` for GTM, positioning, outbound, lifecycle, paid media, pricing, and launch work.
+- Choose `analytics-finance` for KPI narratives, variance commentary, close checklists, metric definitions, and reviewed reporting.
 - Choose `research-validation` for customer research, competitor research, experiments, analytics, and validation.
 - Choose `llm-skill-authoring` when you are creating or improving reusable agent skills.
 - Choose `all` only when you intentionally want every included skill and MCP preset.

@@ -8,6 +8,13 @@ Use this wiki as the entry point for setup, authoring, validation, and release g
 
 - [Getting Started](Getting-Started): choose an install path and verify the first install
 - [Choose a Skillset](Choose-a-Skillset): pick the smallest bundle that fits the work
+- [Host Setup](Host-Setup): choose a host-specific setup path
+- [MCP Presets](MCP-Presets): understand tool presets and host translation
+- [Portability](Portability): keep reusable logic separate from host adapters
+- [Authoring Skills](Authoring-Skills): create or improve atomic skills
+- [Authoring Bundles](Authoring-Bundles): create curated multi-skill skillsets
+- [Validation and Release](Validation-and-Release): check quality before publishing
+- [Troubleshooting](Troubleshooting): resolve common setup and validation failures
 - [Glossary](Glossary): define AgentSkills terms and repository concepts
 
 ## Start Here
@@ -50,9 +57,13 @@ Preview a local install first:
 |---|---|
 | `game-dev` | Game design, implementation, QA, and launch workflows |
 | `html5-game-publishing` | Phaser, Three.js, itch.io packaging, and browser QA |
+| `engineering-delivery` | Issue planning, PR review, regression checks, and release risk |
 | `support-success` | Support triage, reply drafting, escalations, and KB drafts |
+| `revenue-growth` | Account research, approved outreach, campaigns, and funnel work |
 | `sales-marketing` | GTM, positioning, paid media, lifecycle, and sales workflows |
 | `frontend-product` | React, Tailwind, UX, accessibility, and product delivery |
+| `product-research` | Feedback synthesis, PRDs, customer evidence, experiments, and analytics |
+| `analytics-finance` | KPI narratives, variance commentary, close checklists, and reporting |
 | `research-validation` | Competitive research, customer research, experiments, and analytics |
 | `llm-skill-authoring` | Creating, validating, and improving reusable agent skills |
 | `all` | Every included skill and MCP preset |

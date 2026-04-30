@@ -44,6 +44,10 @@ Examples in this repository include:
 - `browser-qa` for browser automation, screenshots, and inspection
 - `full` for broad workflows that need the available MCP tool groups
 
+## Official Skill Validator
+
+The validator used by the repository to check skill structure and metadata before release.
+
 ## Portable Core
 
 The part of AgentSkills that should stay useful across agent hosts.
@@ -68,6 +72,12 @@ A supporting Markdown file that gives a skill a concrete quality bar.
 
 Checklists keep skills from becoming generic advice and make reviews easier.
 
+## Release Gate
+
+The set of checks that should pass before a public release.
+
+In this repository, `scripts/release-check.ps1` is the standard release gate.
+
 ## Routing Template
 
 An instruction file that tells an agent when to use each skill.
@@ -89,6 +99,10 @@ A skillset can include:
 - ordered skills
 - MCP presets
 - a routing template
+
+## Scenario Test
+
+A Markdown task example under `tests/scenarios/` with expected routing behavior defined in `tests/expected-routing.yaml`.
 
 ## Source of Truth
 

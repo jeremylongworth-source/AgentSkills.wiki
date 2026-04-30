@@ -3,25 +3,27 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Choose a Skillset](Choose-a-Skillset)
+- [Host Setup](Host-Setup)
+- [MCP Presets](MCP-Presets)
+- [Portability](Portability)
 - [Glossary](Glossary)
 
 ## Install and Setup
 
-- [Setup Guides](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/setup/README.md)
-- [Compatibility Matrix](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/compatibility.md)
-- [MCP Setup](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/mcp-setup.md)
-- [Troubleshooting](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/troubleshooting.md)
+- [Compatibility Matrix](Compatibility-Matrix)
+- [Troubleshooting](Troubleshooting)
+- [Examples](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs/examples)
 
 ## Create and Maintain
 
-- [Skill Authoring](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/authoring-guide.md)
-- [Bundle Authoring](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/bundle-authoring-guide.md)
+- [Authoring Skills](Authoring-Skills)
+- [Authoring Bundles](Authoring-Bundles)
+- [Validation and Release](Validation-and-Release)
 - [Skill Quality Bar](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/skill-quality-bar.md)
-- [Release Process](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/release-process.md)
 
 ## Repository
 
 - [AgentSkills Repo](https://github.com/jeremylongworth-source/AgentSkills)
 - [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skills)
 - [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skillsets)
-- [Examples](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs/examples)
+- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs)

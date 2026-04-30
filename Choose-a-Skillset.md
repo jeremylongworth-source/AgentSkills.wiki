@@ -8,9 +8,13 @@ A skillset is a curated group of atomic skills, MCP presets, and routing instruc
 
 - Building or designing games: `game-dev`
 - Publishing browser games: `html5-game-publishing`
+- Planning and reviewing engineering delivery: `engineering-delivery`
 - Shipping frontend product work: `frontend-product`
+- Synthesizing product evidence into specs and decisions: `product-research`
 - Handling support and customer success workflows: `support-success`
+- Running revenue growth workflows: `revenue-growth`
 - Planning sales and marketing work: `sales-marketing`
+- Writing analytics and finance narratives for review: `analytics-finance`
 - Validating ideas with evidence: `research-validation`
 - Creating new skills or improving existing ones: `llm-skill-authoring`
 - Testing the full catalog: `all`
@@ -56,6 +60,24 @@ Install:
 
 Choose `game-dev` instead if you also need broad game design, 3D asset planning, multiplayer, story, music, or cinematic work.
 
+## `engineering-delivery`
+
+Use `engineering-delivery` for issue planning, PR review, regression checks, release risk, QA, and launch readiness.
+
+Good fit:
+
+- turning issues into scoped implementation plans
+- reviewing pull requests for defects and missing tests
+- checking regression risk before release
+- summarizing release risk and readiness
+- writing concise engineering handoff notes
+
+Install:
+
+```powershell
+.\scripts\install-skillset.ps1 engineering-delivery
+```
+
 ## `frontend-product`
 
 Use `frontend-product` for product-facing frontend work.
@@ -74,6 +96,25 @@ Install:
 
 ```powershell
 .\scripts\install-skillset.ps1 frontend-product
+```
+
+## `product-research`
+
+Use `product-research` for product discovery, evidence synthesis, PRDs, and product decision support.
+
+Good fit:
+
+- synthesizing feedback into themes and opportunities
+- writing or reviewing product specs
+- customer research and demand validation
+- competitive research
+- experiments and analytics planning
+- turning evidence into concise product recommendations
+
+Install:
+
+```powershell
+.\scripts\install-skillset.ps1 product-research
 ```
 
 ## `support-success`
@@ -111,6 +152,46 @@ Install:
 
 ```powershell
 .\scripts\install-skillset.ps1 sales-marketing
+```
+
+## `revenue-growth`
+
+Use `revenue-growth` for revenue workflows that combine strategy, account research, approved outreach, campaigns, lifecycle, pricing, analytics, and experiments.
+
+Good fit:
+
+- account research and ABM planning
+- positioning and campaign briefs
+- approved prospecting and outreach workflows
+- sales conversion support
+- lifecycle, paid media, pricing, and attribution planning
+- experiment-backed revenue recommendations
+
+Install:
+
+```powershell
+.\scripts\install-skillset.ps1 revenue-growth
+```
+
+Choose `sales-marketing` if you want the broader legacy sales and marketing bundle. Choose `revenue-growth` for a more focused growth workflow.
+
+## `analytics-finance`
+
+Use `analytics-finance` for read-first analytics and finance workflows that need reviewed, evidence-grounded reporting.
+
+Good fit:
+
+- KPI narratives
+- variance commentary
+- finance close checklists
+- metric definitions
+- data quality checks
+- pricing, attribution, and experiment context for reporting
+
+Install:
+
+```powershell
+.\scripts\install-skillset.ps1 analytics-finance
 ```
 
 ## `research-validation`
