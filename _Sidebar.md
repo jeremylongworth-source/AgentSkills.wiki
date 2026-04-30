@@ -1,7 +1,7 @@
 ## AgentSkills Wiki
 
 - [Home](Home)
-- [v0.2.0 Release](Release-v0.2.0)
+- [v0.2.1 Release](Release-v0.2.1)
 - [Getting Started](Getting-Started)
 - [Choose a Skillset](Choose-a-Skillset)
 - [Skillset Catalog](Skillset-Catalog)
@@ -32,7 +32,7 @@
 
 ## Repository
 
-- [AgentSkills v0.2.0](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0)
-- [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/skills)
-- [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/skillsets)
-- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/docs)
+- [AgentSkills v0.2.1](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1)
+- [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/skills)
+- [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/skillsets)
+- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/docs)

@@ -78,6 +78,6 @@ If the host cannot load a server, check command paths, JSON/TOML format, environ
 
 ## Source Docs
 
-- [MCP setup](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/mcp-setup.md)
-- [MCP preset examples](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/examples/mcp-presets.md)
+- [MCP setup](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/mcp-setup.md)
+- [MCP preset examples](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/examples/mcp-presets.md)
 - [Security and governance](Security-and-Governance)

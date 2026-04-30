@@ -16,7 +16,7 @@ These bundles are alpha workflows. They produce reviewable artifacts and should 
 
 ## Context Templates
 
-`v0.2.0` includes context template packs for:
+`v0.2.1` includes context template packs for:
 
 - `templates/context/executive/`
 - `templates/context/fundraising/`
@@ -35,6 +35,6 @@ Use templates to provide project facts, but keep sensitive business, finance, in
 
 ## Source Docs
 
-- [Executive skillsets roadmap](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/executive-skillsets-roadmap.md)
+- [Executive skillsets roadmap](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/executive-skillsets-roadmap.md)
 - [Bundle briefs](Bundle-Briefs)
 - [Security and governance](Security-and-Governance)

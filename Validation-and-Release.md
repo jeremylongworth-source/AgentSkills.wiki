@@ -34,6 +34,12 @@ Useful options:
 
 GitHub Actions runs the release gate on push, pull request, and manual runs with publish dry-run skipped in CI.
 
+In `v0.2.1`, CI runs the release gate on:
+
+- Windows
+- macOS
+- Linux
+
 ## Skill Validation
 
 `validate-skills.ps1` should check:
@@ -65,7 +71,7 @@ Expected checks include:
 
 ## Scenario Checks
 
-`v0.2.0` includes 113 routing scenarios.
+`v0.2.1` includes 113 routing scenarios.
 
 Scenario groups cover AgentOps, AI governance, backend, creator workflows, data, DevOps, docs, executive, founder, operating cadence, owner-operator, quality, skill security, support, revenue, product, game/browser, and frontend performance.
 
@@ -81,7 +87,7 @@ Before tagging or publishing:
 4. Confirm `gh skill publish --dry-run` returns `ok`.
 5. Confirm the validation tracker reflects the latest gate.
 6. Confirm no private packets, customer data, secrets, local paths, logs, caches, or generated temp output are included.
-7. Confirm the GitHub release is marked prerelease unless the release owner accepts remaining alpha evidence gaps.
+7. For a normal release, confirm stable distribution is not being confused with alpha bundle promotion.
 
 Do not rewrite a bad protected `v*` tag. Fix forward with a patch release.
 
@@ -91,10 +97,12 @@ Do not rewrite a bad protected `v*` tag. Fix forward with a patch release.
 - Cross-platform claims require macOS, Linux, and Windows runs.
 - Fresh-home install claims require smoke-test evidence.
 - Scenario validation does not prove real-world adoption.
+- Normal release status can describe stable install, validation, and documentation paths while role-based bundles remain alpha.
 
 ## Source Docs
 
-- [Release process](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/release-process.md)
-- [Release owner checklist](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/release-owner-checklist.md)
-- [v0.2 validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/v0.2-validation-tracker.md)
-- [Release-v0.2.0](Release-v0.2.0)
+- [Release process](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/release-process.md)
+- [Release owner checklist](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/release-owner-checklist.md)
+- [Stable release plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/stable-release-plan.md)
+- [v0.2 validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/v0.2-validation-tracker.md)
+- [Release-v0.2.1](Release-v0.2.1)

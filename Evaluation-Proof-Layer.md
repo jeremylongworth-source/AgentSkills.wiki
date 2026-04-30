@@ -2,18 +2,18 @@
 
 Use this page when you need to prove that a skill or bundle improves real outputs and stays inside safe operating boundaries.
 
-The `v0.2.0` evaluation layer is lightweight by design: scenario prompts, real-input packets, before/after reports, reviewer notes, quality rubrics, and security review templates.
+The `v0.2.1` evaluation layer is lightweight by design: scenario prompts, real-input packets, before/after reports, reviewer notes, quality rubrics, and security review templates.
 
 ## Core Artifacts
 
-- [Evaluation method](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/evaluation-method.md)
-- [v0.2 alpha validation plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/v0.2-alpha-validation-plan.md)
-- [v0.2 validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/v0.2-validation-tracker.md)
-- [Real-input packet template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/real-input-packet-template.md)
-- [Scenario test template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/scenario-test-template.md)
-- [Before/after report template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/before-after-report-template.md)
-- [Skill quality rubric](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/skill-quality-rubric.md)
-- [Security review template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/security-review-template.md)
+- [Evaluation method](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/evaluation-method.md)
+- [v0.2 alpha validation plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/v0.2-alpha-validation-plan.md)
+- [v0.2 validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/v0.2-validation-tracker.md)
+- [Real-input packet template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/real-input-packet-template.md)
+- [Scenario test template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/scenario-test-template.md)
+- [Before/after report template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/before-after-report-template.md)
+- [Skill quality rubric](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/skill-quality-rubric.md)
+- [Security review template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/security-review-template.md)
 
 ## Packet Workflow
 
@@ -51,6 +51,6 @@ Real or anonymized outside packets are still needed before high-risk bundles sho
 
 ## Source Docs
 
-- [Evaluation proof layer](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/docs/evaluation)
-- [Validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/evaluation/v0.2-validation-tracker.md)
-- [Release-v0.2.0](Release-v0.2.0)
+- [Evaluation proof layer](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/docs/evaluation)
+- [Validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/v0.2-validation-tracker.md)
+- [Release-v0.2.1](Release-v0.2.1)

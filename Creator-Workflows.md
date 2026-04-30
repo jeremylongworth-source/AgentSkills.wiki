@@ -1,6 +1,6 @@
 # Creator Workflows
 
-Use this page to choose among the eight creator bundles in `v0.2.0`.
+Use this page to choose among the eight creator bundles in `v0.2.1`.
 
 Creator bundles are alpha workflows. They are designed for draft-first, review-gated work. Public posts, sponsorship terms, disclosures, platform-policy decisions, rights decisions, and public responses should stay human-reviewed.
 
@@ -30,6 +30,6 @@ The release includes creator forward-test reports, but many creator workflows st
 
 ## Source Docs
 
-- [Creator skillsets roadmap](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/creator-skillsets-roadmap.md)
-- [Creator bundle briefs](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/docs/bundles)
+- [Creator skillsets roadmap](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/creator-skillsets-roadmap.md)
+- [Creator bundle briefs](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/docs/bundles)
 - [Evaluation proof layer](Evaluation-Proof-Layer)

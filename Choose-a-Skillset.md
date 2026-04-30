@@ -109,7 +109,7 @@ Preview before writing:
 Install one skill for another host:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent github-copilot --scope project --pin v0.2.0
+gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent github-copilot --scope project --pin v0.2.1
 ```
 
 ## If You Are Still Unsure

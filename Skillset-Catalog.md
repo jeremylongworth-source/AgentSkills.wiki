@@ -1,6 +1,6 @@
 # Skillset Catalog
 
-This page lists the 32 skillsets in the published `v0.2.0` release.
+This page lists the 32 skillsets in the published `v0.2.1` release.
 
 Use [Choose a Skillset](Choose-a-Skillset) for decision guidance and [Bundle Briefs](Bundle-Briefs) for role-based bundle details.
 
@@ -49,5 +49,5 @@ Use [Choose a Skillset](Choose-a-Skillset) for decision guidance and [Bundle Bri
 
 ## Source
 
-- [Skillset manifests](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/skillsets)
-- [v0.2.0 release notes](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/release-notes/v0.2.0.md)
+- [Skillset manifests](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/skillsets)
+- [v0.2.1 release notes](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/release-notes/v0.2.1.md)

@@ -30,7 +30,7 @@ Host adapters can name paths, commands, and config formats that only apply to on
 
 ## Context Templates
 
-`v0.2.0` includes context template packs under `templates/context/`.
+`v0.2.1` includes context template packs under `templates/context/`.
 
 Examples:
 
@@ -91,6 +91,6 @@ Avoid:
 
 ## Source Docs
 
-- [Vendor neutrality](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/vendor-neutrality.md)
+- [Vendor neutrality](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/vendor-neutrality.md)
 - [Compatibility matrix](Compatibility-Matrix)
 - [MCP presets](MCP-Presets)

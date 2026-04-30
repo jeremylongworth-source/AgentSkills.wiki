@@ -1,5 +1,7 @@
 # v0.2.0 Release
 
+This is a historical prerelease page. The current normal stable release is [v0.2.1](Release-v0.2.1).
+
 Use this page to understand what changed in `v0.2.0` and how to describe the release accurately.
 
 `v0.2.0` was published on April 30, 2026. It expands AgentSkills from the initial builder-focused library into a larger prerelease portfolio of scenario-tested alpha skillsets.

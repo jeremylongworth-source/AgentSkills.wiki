@@ -52,7 +52,7 @@ A reusable group of MCP server snippets, such as `docs-research`, `browser-qa`, 
 
 ## MCP Server Snippet
 
-A host-specific MCP server config fragment. In `v0.2.0`, snippets under `mcp/servers/` are Codex TOML.
+A host-specific MCP server config fragment. In `v0.2.1`, snippets under `mcp/servers/` are Codex TOML.
 
 ## Pilot Metric
 
@@ -65,6 +65,10 @@ The part of AgentSkills that should stay useful across agent hosts: `SKILL.md`, 
 ## Prerelease
 
 A release state used when the release is public but still carries alpha or evidence-boundary caveats.
+
+## Normal Release
+
+A release state used when the public distribution, install, validation, and documentation paths are stable. In `v0.2.1`, normal release status does not mean every expanded role-based bundle is proven beyond alpha.
 
 ## Project Instructions
 

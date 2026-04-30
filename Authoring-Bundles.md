@@ -45,10 +45,10 @@ Optional fields:
 
 Use the bundle brief template before adding a new role-based bundle:
 
-- [Bundle brief template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/templates/bundles/bundle-brief.md)
-- [Expansion proposal map](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/templates/bundles/expansion-proposal-map.md)
+- [Bundle brief template](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/templates/bundles/bundle-brief.md)
+- [Expansion proposal map](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/templates/bundles/expansion-proposal-map.md)
 
-Completed briefs live under [`docs/bundles/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/docs/bundles).
+Completed briefs live under [`docs/bundles/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/docs/bundles).
 
 ## Skill Order
 
@@ -61,7 +61,7 @@ Order skills by how the agent should usually route work:
 
 ## Routing Templates
 
-`v0.2.0` includes many per-bundle routing templates under `agents/`.
+`v0.2.1` includes many per-bundle routing templates under `agents/`.
 
 Use a dedicated `agents/AGENTS.<bundle>.md` when the bundle needs distinct routing. Reuse `AGENTS.full.md`, `AGENTS.game-dev.md`, or another existing template when a dedicated file would add noise.
 
@@ -91,7 +91,7 @@ A bundle is ready when:
 
 ## Source Docs
 
-- [Bundle authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/bundle-authoring-guide.md)
+- [Bundle authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/bundle-authoring-guide.md)
 - [Bundle briefs](Bundle-Briefs)
-- [Bundle expansion map](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/bundle-expansion-map.md)
-- [Bundle expansion decisions](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/bundle-expansion-decisions.md)
+- [Bundle expansion map](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/bundle-expansion-map.md)
+- [Bundle expansion decisions](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/bundle-expansion-decisions.md)

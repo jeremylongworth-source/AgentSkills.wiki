@@ -7,7 +7,7 @@ AgentSkills has two main install paths:
 - Install one atomic skill when you need one focused workflow.
 - Install a skillset when you want a curated bundle for a broader job.
 
-The repository tag [`v0.2.0`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0) is the source of truth for this wiki pass.
+The repository tag [`v0.2.1`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1) is the source of truth for this wiki pass.
 
 ## Before You Install
 
@@ -29,10 +29,10 @@ Preview the skill first:
 gh skill preview jeremylongworth-source/AgentSkills game-threejs-development
 ```
 
-Install and pin the skill to `v0.2.0`:
+Install and pin the skill to `v0.2.1`:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope user --pin v0.2.0
+gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope user --pin v0.2.1
 ```
 
 Change `--agent` and `--scope` for your host and install target.
@@ -75,7 +75,7 @@ Use:
 - `CLAUDE.md` for Claude Code
 - `GEMINI.md` for Gemini CLI
 
-Host starter templates live under [`templates/hosts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/templates/hosts).
+Host starter templates live under [`templates/hosts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/templates/hosts).
 
 ## Pick a First Skillset
 

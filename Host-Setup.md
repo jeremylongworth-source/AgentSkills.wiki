@@ -2,7 +2,7 @@
 
 Use this page when you need to install AgentSkills into a specific AI coding agent.
 
-The wiki gives the decision path. The repository setup docs hold the exact host commands and paths for `v0.2.0`.
+The wiki gives the decision path. The repository setup docs hold the exact host commands and paths for `v0.2.1`.
 
 ## Choose an Install Path
 
@@ -21,10 +21,10 @@ Preview first:
 gh skill preview jeremylongworth-source/AgentSkills concise-technical-writing
 ```
 
-Install and pin to `v0.2.0`:
+Install and pin to `v0.2.1`:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent codex --scope user --pin v0.2.0
+gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent codex --scope user --pin v0.2.1
 ```
 
 Change `--agent` for your host:
@@ -63,7 +63,7 @@ Project routing tells the agent when to use each skill.
 | Claude Code | `CLAUDE.md`, often as a wrapper around `AGENTS.md` |
 | Gemini CLI | `GEMINI.md`, often as a wrapper around `AGENTS.md` |
 
-Starter templates live under [`templates/hosts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/templates/hosts), including `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, Cursor rules, and Copilot instructions.
+Starter templates live under [`templates/hosts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/templates/hosts), including `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, Cursor rules, and Copilot instructions.
 
 ## Verify Setup
 
@@ -86,6 +86,6 @@ If setup fails, see [Troubleshooting](Troubleshooting).
 
 ## Source Docs
 
-- [Setup guides](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.0/docs/setup)
+- [Setup guides](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/docs/setup)
 - [Compatibility matrix](Compatibility-Matrix)
 - [MCP presets](MCP-Presets)

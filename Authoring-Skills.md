@@ -72,7 +72,7 @@ A skill is ready when it:
 
 ## Source Docs
 
-- [Skill authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/authoring-guide.md)
-- [Skill quality bar](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.0/docs/skill-quality-bar.md)
+- [Skill authoring guide](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/authoring-guide.md)
+- [Skill quality bar](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/skill-quality-bar.md)
 - [Evaluation proof layer](Evaluation-Proof-Layer)
 - [Security and governance](Security-and-Governance)
