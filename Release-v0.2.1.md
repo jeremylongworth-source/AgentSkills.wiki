@@ -2,6 +2,8 @@
 
 Use this page to understand what changed in `v0.2.1` and how to describe the stable release accurately.
 
+This is a historical stable-distribution patch. The current release is [v0.2.2](Release-v0.2.2).
+
 `v0.2.1` was published on April 30, 2026 as the normal stable release for the expanded v0.2 portfolio.
 
 ## Release State

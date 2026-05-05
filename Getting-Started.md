@@ -7,7 +7,7 @@ AgentSkills has two main install paths:
 - Install one atomic skill when you need one focused workflow.
 - Install a skillset when you want a curated bundle for a broader job.
 
-The repository tag [`v0.2.1`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1) is the source of truth for this wiki pass.
+The repository tag [`v0.2.2`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2) is the source of truth for this wiki pass.
 
 ## Before You Install
 
@@ -29,10 +29,10 @@ Preview the skill first:
 gh skill preview jeremylongworth-source/AgentSkills game-threejs-development
 ```
 
-Install and pin the skill to `v0.2.1`:
+Install and pin the skill to `v0.2.2`:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope user --pin v0.2.1
+gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope user --pin v0.2.2
 ```
 
 Change `--agent` and `--scope` for your host and install target.
@@ -75,7 +75,7 @@ Use:
 - `CLAUDE.md` for Claude Code
 - `GEMINI.md` for Gemini CLI
 
-Host starter templates live under [`templates/hosts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.1/templates/hosts).
+Host starter templates live under [`templates/hosts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/templates/hosts).
 
 ## Pick a First Skillset
 
@@ -83,6 +83,7 @@ If you are unsure where to start:
 
 - Choose `game-dev` or `html5-game-publishing` for game work.
 - Choose `executive-command-center`, `founder-fundraising-ir`, `ai-transformation-governance`, `owner-operator-os`, or `operating-cadence` for leadership and operator workflows.
+- Choose `business-analysis` for guided discovery, BRDs, stakeholder requirements, process scope, and implementation handoff.
 - Choose `engineering-delivery`, `backend-api`, `devops-cloud-release`, `quality-testing`, `technical-documentation`, or `data-analytics-bi` for engineering, docs, release, and data work.
 - Choose `creator-content-engine` first for creator content, then add the specific creator bundle that matches sponsorship, analytics, monetization, ops, community, reputation, or AI production work.
 - Choose `agentops-evaluation` when you need to prove a skill or bundle improves outputs.

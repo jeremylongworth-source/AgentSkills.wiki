@@ -1,6 +1,6 @@
 # Security and Governance
 
-Use this page for the safety, review, and evidence boundaries that matter in `v0.2.1`.
+Use this page for the safety, review, and evidence boundaries that matter in `v0.2.2`.
 
 ## Default Posture
 
@@ -44,7 +44,7 @@ Before enabling MCP servers in sensitive workspaces:
 
 ## Release Evidence Boundaries
 
-`v0.2.1` is a normal release for the distribution path. Do not treat that as proof that every role-based bundle is mature beyond alpha.
+`v0.2.2` is a normal release for the distribution path. Do not treat that as proof that every role-based bundle is mature beyond alpha.
 
 Do not claim:
 
@@ -54,8 +54,8 @@ Do not claim:
 
 ## Source Docs
 
-- [Skill security audit brief](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/bundles/skill-security-audit.md)
-- [Security policy](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/SECURITY.md)
-- [MCP setup](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/mcp-setup.md)
-- [Stable release plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/stable-release-plan.md)
-- [v0.2 release handoff](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/v0.2-release-handoff.md)
+- [Skill security audit brief](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/bundles/skill-security-audit.md)
+- [Security policy](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/SECURITY.md)
+- [MCP setup](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/mcp-setup.md)
+- [Stable release plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/stable-release-plan.md)
+- [v0.2 release handoff](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/v0.2-release-handoff.md)

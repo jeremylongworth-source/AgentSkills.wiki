@@ -22,6 +22,6 @@ The portable skill content stays the same. Host adapters decide where that conte
 
 ## Source Docs
 
-- [Compatibility doc](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/compatibility.md)
+- [Compatibility doc](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/compatibility.md)
 - [Host setup](Host-Setup)
 - [MCP presets](MCP-Presets)

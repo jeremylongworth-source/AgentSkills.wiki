@@ -52,7 +52,7 @@ A reusable group of MCP server snippets, such as `docs-research`, `browser-qa`, 
 
 ## MCP Server Snippet
 
-A host-specific MCP server config fragment. In `v0.2.1`, snippets under `mcp/servers/` are Codex TOML.
+A host-specific MCP server config fragment. In `v0.2.2`, snippets under `mcp/servers/` are Codex TOML.
 
 ## Pilot Metric
 
@@ -68,7 +68,7 @@ A release state used when the release is public but still carries alpha or evide
 
 ## Normal Release
 
-A release state used when the public distribution, install, validation, and documentation paths are stable. In `v0.2.1`, normal release status does not mean every expanded role-based bundle is proven beyond alpha.
+A release state used when the public distribution, install, validation, and documentation paths are stable. In `v0.2.2`, normal release status does not mean every expanded role-based bundle is proven beyond alpha.
 
 ## Project Instructions
 

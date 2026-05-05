@@ -129,6 +129,6 @@ Common causes:
 
 ## Source Docs
 
-- [Troubleshooting doc](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/troubleshooting.md)
+- [Troubleshooting doc](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/troubleshooting.md)
 - [Validation and release](Validation-and-Release)
 - [MCP presets](MCP-Presets)

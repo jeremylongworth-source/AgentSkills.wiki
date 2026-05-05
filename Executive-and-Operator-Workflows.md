@@ -1,6 +1,6 @@
 # Executive and Operator Workflows
 
-Use this page for leadership, founder, owner-operator, operating cadence, and AI transformation bundles.
+Use this page for leadership, founder, owner-operator, operating cadence, business analysis, and AI transformation bundles.
 
 These bundles are alpha workflows. They produce reviewable artifacts and should not be treated as final legal, financial, employment, compliance, investment, or governance advice.
 
@@ -13,10 +13,11 @@ These bundles are alpha workflows. They produce reviewable artifacts and should 
 | AI use-case portfolios, pilot selection, AI risk registers, vendor evaluation, governance, adoption, and pilot-to-scale planning | `ai-transformation-governance` |
 | Owner dashboards, cash-flow triage, pricing and margin review, vendor negotiation, and operations bottleneck review | `owner-operator-os` |
 | Weekly leadership meetings, OKR reviews, decision registers, escalation tracking, monthly business reviews, and quarterly planning | `operating-cadence` |
+| Guided discovery, BRDs, stakeholder requirements, business rules, process scope, traceability, and implementation handoff | `business-analysis` |
 
 ## Context Templates
 
-`v0.2.1` includes context template packs for:
+`v0.2.2` includes context template packs for:
 
 - `templates/context/executive/`
 - `templates/context/fundraising/`
@@ -35,6 +36,6 @@ Use templates to provide project facts, but keep sensitive business, finance, in
 
 ## Source Docs
 
-- [Executive skillsets roadmap](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/executive-skillsets-roadmap.md)
+- [Executive skillsets roadmap](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/executive-skillsets-roadmap.md)
 - [Bundle briefs](Bundle-Briefs)
 - [Security and governance](Security-and-Governance)

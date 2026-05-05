@@ -1,6 +1,6 @@
 # v0.2.0 Release
 
-This is a historical prerelease page. The current normal stable release is [v0.2.1](Release-v0.2.1).
+This is a historical prerelease page. The current normal stable release is [v0.2.2](Release-v0.2.2).
 
 Use this page to understand what changed in `v0.2.0` and how to describe the release accurately.
 

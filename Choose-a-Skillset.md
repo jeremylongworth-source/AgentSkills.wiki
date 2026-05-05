@@ -22,6 +22,7 @@ For the full table, see [Skillset Catalog](Skillset-Catalog).
 - Technical docs: `technical-documentation`
 - Data and BI: `data-analytics-bi`
 - Product research: `product-research`
+- Business analysis: `business-analysis`
 - Revenue growth: `revenue-growth`
 - Support success: `support-success`
 - Analytics and finance reporting: `analytics-finance`
@@ -60,9 +61,10 @@ Use these when the work is business-facing and should usually stay draft-first o
 | `ai-transformation-governance` | You need AI use-case portfolios, pilot selection, AI risk registers, vendor evaluation, governance, adoption, or pilot-to-scale planning. |
 | `owner-operator-os` | You need owner dashboards, cash-flow triage, pricing and margin review, vendor negotiation, or operations bottleneck review. |
 | `operating-cadence` | You need weekly leadership meetings, OKR reviews, decision registers, escalation tracking, MBRs, or quarterly planning. |
-| `support-success` | You need ticket triage, safe reply drafts, escalation packs, KB drafts, customer evidence, or support metrics. |
+| `support-success` | You need ticket triage, safe reply drafts, escalation packs, KB drafts, account health, retention, customer evidence, or support metrics. |
 | `product-research` | You need feedback synthesis, PRDs, customer evidence, competitive research, experiments, analytics, or product decisions. |
-| `revenue-growth` | You need positioning, account research, approved outreach, sales conversion, campaigns, lifecycle, pricing, analytics, or experiments. |
+| `business-analysis` | You need guided discovery, BRDs, stakeholder requirements, scope, process impacts, traceability, validation, or implementation handoff. |
+| `revenue-growth` | You need positioning, account research, pipeline management, approved outreach, sales conversion, campaigns, lifecycle, pricing, analytics, or experiments. |
 | `analytics-finance` | You need KPI narratives, variance commentary, close checklists, metric definitions, data quality, or reviewed reporting. |
 | `sales-marketing` | You want the broader legacy sales, marketing, research, growth, lifecycle, analytics, pricing, and launch bundle. |
 | `research-validation` | You need broad customer research, competitive research, experimentation, analytics, playtesting, or validation. |
@@ -109,7 +111,7 @@ Preview before writing:
 Install one skill for another host:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent github-copilot --scope project --pin v0.2.1
+gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent github-copilot --scope project --pin v0.2.2
 ```
 
 ## If You Are Still Unsure

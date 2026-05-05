@@ -34,7 +34,7 @@ Useful options:
 
 GitHub Actions runs the release gate on push, pull request, and manual runs with publish dry-run skipped in CI.
 
-In `v0.2.1`, CI runs the release gate on:
+In `v0.2.2`, CI runs the release gate on:
 
 - Windows
 - macOS
@@ -71,9 +71,9 @@ Expected checks include:
 
 ## Scenario Checks
 
-`v0.2.1` includes 113 routing scenarios.
+`v0.2.2` includes 123 routing scenarios.
 
-Scenario groups cover AgentOps, AI governance, backend, creator workflows, data, DevOps, docs, executive, founder, operating cadence, owner-operator, quality, skill security, support, revenue, product, game/browser, and frontend performance.
+Scenario groups cover AgentOps, AI governance, backend, business analysis, creator workflows, data, DevOps, docs, executive, founder, operating cadence, owner-operator, quality, skill security, support, revenue, product, game/browser, and frontend performance.
 
 Scenario routing must match `tests/expected-routing.yaml` exactly.
 
@@ -101,8 +101,8 @@ Do not rewrite a bad protected `v*` tag. Fix forward with a patch release.
 
 ## Source Docs
 
-- [Release process](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/release-process.md)
-- [Release owner checklist](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/release-owner-checklist.md)
-- [Stable release plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/stable-release-plan.md)
-- [v0.2 validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.1/docs/evaluation/v0.2-validation-tracker.md)
-- [Release-v0.2.1](Release-v0.2.1)
+- [Release process](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/release-process.md)
+- [Release owner checklist](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/release-owner-checklist.md)
+- [Stable release plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/stable-release-plan.md)
+- [v0.2 validation tracker](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/evaluation/v0.2-validation-tracker.md)
+- [Release-v0.2.2](Release-v0.2.2)
