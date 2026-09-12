@@ -1,111 +1,105 @@
 # AgentSkills Wiki
 
-AgentSkills packages portable agent skills, skillsets, MCP presets, routing templates, evaluation artifacts, and host setup guidance for AI coding agents.
+AgentSkills is a portable library of agent skills, curated skillsets, MCP
+presets, routing templates, and evaluation guidance for AI coding agents.
 
-This wiki is the orientation layer for the published `v0.2.2` release. The repository tag remains the source of truth.
+Use the repository README for the shortest path to installation. Use this wiki
+when you need to choose a workflow, compare hosts, understand portability, or
+author and validate new skills.
 
-## v0.2.2 Snapshot
+## Release Status
 
-`v0.2.2` was published on May 5, 2026 as the current normal release for the expanded v0.2 portfolio.
+The latest published release is `v0.2.2`. It is the stable distribution
+baseline:
 
-| Area | Count |
+| Published baseline | Count |
 |---|---:|
 | Validated skill files | 166 |
 | Validated skillsets | 33 |
 | Routing scenarios | 123 |
-| Role-based alpha bundles | 26 |
+| Expanded bundle briefs | 26 |
 
-The release gate includes skill validation, skillset validation, scenario validation, docs validation, all-skillset dry runs, fresh Codex home smoke tests, secret and local-path scans, `gh skill publish --dry-run`, and cross-platform GitHub Actions gates on Windows, macOS, and Linux.
+The default branch currently contains an unreleased development preview with
+`167` skills, `34` skillsets, `124` routing scenarios, and a new
+`creator-youtube-local-production` bundle. Treat those additions as subject to
+change until they are included in a tagged release.
 
-Start with [v0.2.2 Release](Release-v0.2.2) for stable release scope, bundle maturity boundaries, and evidence status.
-
-`v0.2.2` adds `agentskills-project-onboarding` for focused setup in a new repository, `business-analysis` for guided discovery and BRD handoff, and `customer-health-review` for customer success, renewal risk, QBR, adoption, and success-plan workflows.
+Start with [v0.2.2 Release](Release-v0.2.2) for published-release scope and
+with [Validation and Release](Validation-and-Release) before publishing
+changes.
 
 ## Start Here
 
-1. Read [Getting Started](Getting-Started) if you are installing AgentSkills for the first time.
-2. Use [Choose a Skillset](Choose-a-Skillset) to pick a workflow family.
-3. Use [Skillset Catalog](Skillset-Catalog) for the full `v0.2.2` catalog.
-4. Use [Host Setup](Host-Setup) and [MCP Presets](MCP-Presets) for installation details.
-5. Use [Evaluation Proof Layer](Evaluation-Proof-Layer) before claiming a bundle is proven beyond alpha.
+1. Read [Getting Started](Getting-Started) for the install decision path.
+2. Use [Choose a Skillset](Choose-a-Skillset) to find the smallest useful bundle.
+3. Use [Skillset Catalog](Skillset-Catalog) for descriptions and skill counts.
+4. Use [Host Setup](Host-Setup) and [Compatibility Matrix](Compatibility-Matrix)
+   for host-specific paths.
+5. Read [Security and Governance](Security-and-Governance) before installing
+   skills with scripts, MCP servers, or high-impact workflows.
 
 ## Workflow Families
 
-- [Creator Workflows](Creator-Workflows): content, sponsorship, analytics, monetization, ops, community, reputation, and AI production.
-- [Executive and Operator Workflows](Executive-and-Operator-Workflows): executive briefs, founder fundraising, AI governance, owner operations, operating cadence, and business analysis.
-- [Engineering, Technical, and Data Workflows](Engineering-Technical-and-Data-Workflows): engineering delivery, backend API, DevOps, quality, documentation, data, and BI.
-- [Security and Governance](Security-and-Governance): skill security, MCP package risk, bundle maturity boundaries, and approval gates.
+- [Creator Workflows](Creator-Workflows): content, sponsorship, analytics,
+  monetization, operations, community, reputation, and AI production.
+- [Executive and Operator Workflows](Executive-and-Operator-Workflows):
+  leadership, fundraising, governance, owner operations, cadence, and
+  business analysis.
+- [Engineering, Technical, and Data Workflows](Engineering-Technical-and-Data-Workflows):
+  engineering delivery, backend, DevOps, testing, documentation, frontend,
+  analytics, and BI.
+- [Security and Governance](Security-and-Governance): threat modeling,
+  prompt-injection review, data handling, script review, supply chain, and
+  install safety.
 
 ## Common Installs
 
-Install a discoverable skill with GitHub CLI:
+Preview one skill before installing it:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills
+gh skill preview jeremylongworth-source/AgentSkills game-threejs-development
 ```
 
-Install one pinned skill from `v0.2.2`:
+Install a pinned published skill:
 
 ```powershell
-gh skill install jeremylongworth-source/AgentSkills game-threejs-development --pin v0.2.2
+gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope user --pin v0.2.2
 ```
 
-Install a local Codex skillset from a cloned repo:
-
-```powershell
-.\scripts\install-skillset.ps1 game-dev
-```
-
-Preview a local install first:
+Preview and install a local Codex skillset:
 
 ```powershell
 .\scripts\install-skillset.ps1 game-dev -DryRun
+.\scripts\install-skillset.ps1 game-dev
 ```
 
-## High-Use Skillsets
-
-| Skillset | Best for |
-|---|---|
-| `game-dev` | Game design, implementation, QA, and launch |
-| `html5-game-publishing` | Phaser, Three.js, itch.io, and browser QA |
-| `executive-command-center` | Executive briefs, decisions, risks, and action tracking |
-| `founder-fundraising-ir` | Investor updates, fundraising narrative, data rooms, and diligence |
-| `ai-transformation-governance` | AI use cases, pilots, governance, vendors, and adoption |
-| `engineering-delivery` | Issue planning, PR review, regression, and release risk |
-| `agentops-evaluation` | Skill benchmarks, scenarios, before/after reports, and scoring |
-| `skill-security-audit` | Review-only skill install and publish security checks |
-| `technical-documentation` | READMEs, API docs, release notes, changelogs, and migrations |
-| `business-analysis` | Guided discovery, BRDs, stakeholder requirements, and implementation handoff |
-| `support-success` | Support, customer success, account health, KB, and escalation work |
-| `revenue-growth` | Positioning, pipeline, outreach, conversion, lifecycle, and analytics |
-| `creator-content-engine` | Content pillars, hooks, scripts, calendars, captions, and repurposing |
-| `creator-reputation-risk` | Disclosure, rights, AI labeling, brand safety, and response review |
-| `all` | Every included skill and MCP preset |
-
-See [Skillset Catalog](Skillset-Catalog) for all 33 skillsets.
+The local installer is a Codex adapter. For other hosts, use the manifest as a
+shopping list and follow [Host Setup](Host-Setup).
 
 ## Repository Map
 
-- [`skills/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/skills): 166 atomic portable skills
-- [`skillsets/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/skillsets): 33 curated multi-skill bundles
-- [`mcp/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/mcp): MCP presets and server snippets
-- [`agents/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/agents): routing templates for agent instruction files
-- [`templates/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/templates): host, bundle, and context starter templates
-- [`scripts/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/scripts): install, validation, listing, docs, and release helpers
-- [`tests/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/tests): routing scenarios and expected-routing validation
-- [`docs/`](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/docs): setup, compatibility, examples, authoring, evaluation, and release docs
+- `skills/`: [atomic portable skills](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skills)
+- `skillsets/`: [curated multi-skill bundles](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skillsets)
+- `mcp/`: [MCP presets and server snippets](https://github.com/jeremylongworth-source/AgentSkills/tree/main/mcp)
+- `agents/`: [routing templates](https://github.com/jeremylongworth-source/AgentSkills/tree/main/agents)
+- `templates/`: [host, bundle, and context starters](https://github.com/jeremylongworth-source/AgentSkills/tree/main/templates)
+- `scripts/`: [install, validation, listing, and release helpers](https://github.com/jeremylongworth-source/AgentSkills/tree/main/scripts)
+- `tests/`: [routing scenarios and expected-routing validation](https://github.com/jeremylongworth-source/AgentSkills/tree/main/tests)
+- `docs/`: [setup, examples, authoring, evaluation, security, and release docs](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs)
 
-## Key Source Docs
+## Key Links
 
-- [README](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/README.md)
-- [Changelog](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/CHANGELOG.md)
-- [v0.2.2 release notes](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/release-notes/v0.2.2.md)
-- [Stable release plan](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/stable-release-plan.md)
-- [Bundle briefs](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/docs/bundles)
-- [Evaluation proof layer](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/docs/evaluation)
-- [Release handoff](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/v0.2-release-handoff.md)
-- [Release owner checklist](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/release-owner-checklist.md)
+- [AgentSkills repository](https://github.com/jeremylongworth-source/AgentSkills)
+- [Repository README](https://github.com/jeremylongworth-source/AgentSkills/blob/main/README.md)
+- [Published v0.2.2 tag](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2)
+- [Changelog](https://github.com/jeremylongworth-source/AgentSkills/blob/main/CHANGELOG.md)
+- [Examples](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs/examples)
+- [Bundle briefs](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs/bundles)
+- [Evaluation proof layer](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs/evaluation)
 
 ## Project Principles
 
-AgentSkills keeps portable workflow logic in Markdown skills, references, scripts, skillset manifests, MCP presets, and routing templates. Host-specific setup belongs in adapter metadata, setup guides, templates, and installer scripts.
+Keep reusable workflow logic portable. Put host-specific paths and commands in
+setup guides, templates, installer scripts, or adapter metadata. Preview skills
+before installation, keep high-impact actions human-reviewed, and distinguish
+scenario validation from proof of real-world adoption.

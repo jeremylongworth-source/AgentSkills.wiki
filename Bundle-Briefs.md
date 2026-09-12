@@ -2,7 +2,9 @@
 
 Bundle briefs define the user, workflow, safety rules, context templates, pilot metrics, and acceptance criteria for expanded role-based bundles.
 
-In `v0.2.2`, the repository includes 26 expanded role-based alpha bundle briefs.
+The published `v0.2.2` release includes 26 expanded role-based alpha
+bundle briefs. The current default branch adds the development-preview
+`creator-youtube-local-production` brief, for 27 in the working tree.
 
 ## Brief Index
 
@@ -34,6 +36,7 @@ In `v0.2.2`, the repository includes 26 expanded role-based alpha bundle briefs.
 | [`creator-community`](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/bundles/creator-community.md) | Comment and DM triage, moderation, feedback, polls, and engagement |
 | [`creator-reputation-risk`](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/bundles/creator-reputation-risk.md) | Disclosure, AI labeling, rights, platform risk, brand safety, and response review |
 | [`creator-ai-production`](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/docs/bundles/creator-ai-production.md) | AI media prompt briefs, synthetic characters, provenance, rights, and review gates |
+| [`creator-youtube-local-production`](https://github.com/jeremylongworth-source/AgentSkills/blob/main/docs/bundles/creator-youtube-local-production.md) | Topic backlogs, narrated explainers, local FFMPEG assembly, export validation, and publishing QA |
 
 ## How to Use a Brief
 

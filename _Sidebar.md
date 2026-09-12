@@ -34,7 +34,8 @@
 
 ## Repository
 
-- [AgentSkills v0.2.2](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2)
-- [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/skills)
-- [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/skillsets)
-- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/docs)
+- [Current default branch](https://github.com/jeremylongworth-source/AgentSkills/tree/main)
+- [Published v0.2.2](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2)
+- [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skills)
+- [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skillsets)
+- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs)

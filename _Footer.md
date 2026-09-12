@@ -1,1 +1,3 @@
-The `v0.2.2` repository tag is the source of truth for this wiki pass. `v0.2.2` is the normal stable release; expanded role-based bundles remain alpha unless separately promoted.
+Published baseline: `v0.2.2`. The current default branch may contain
+unreleased skill and documentation changes. Expanded role-based bundles remain
+alpha unless separately promoted with appropriate evidence.

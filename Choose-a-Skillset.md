@@ -28,7 +28,8 @@ For the full table, see [Skillset Catalog](Skillset-Catalog).
 - Analytics and finance reporting: `analytics-finance`
 - Skill evaluation: `agentops-evaluation`
 - Skill security review: `skill-security-audit`
-- Creator workflows: choose one of the eight `creator-*` bundles
+- Creator workflows: choose one of the eight published `creator-*` bundles, or
+  the development-preview `creator-youtube-local-production` bundle
 - Broad legacy sales and marketing: `sales-marketing`
 - Broad validation: `research-validation`
 - Skill authoring: `llm-skill-authoring`
@@ -93,6 +94,7 @@ Start with the bundle that matches the actual creator job.
 | `creator-community` | You need comment and DM triage, moderation review, audience feedback synthesis, polls, engagement planning, event prompts, or reviewed replies. |
 | `creator-reputation-risk` | You need sponsored disclosure checks, AI labeling, rights and copyright risk, platform-policy uncertainty, brand safety, controversy response briefs, or hold/revise/go recommendations. |
 | `creator-ai-production` | You need provider-neutral AI content briefs, image/video/audio prompt packs, synthetic character bibles, voiceover planning, provenance, disclosure, rights, or human-review gates. |
+| `creator-youtube-local-production` | You need a development-preview workflow for recurring narrated YouTube explainers, local FFMPEG assembly, export validation, and publishing QA. |
 
 ## Install Examples
 

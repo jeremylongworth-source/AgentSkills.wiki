@@ -1,6 +1,8 @@
 # Skillset Catalog
 
-This page lists the 33 skillsets in the published `v0.2.2` release.
+This page lists the 34 skillsets in the current default-branch development
+scope. The published `v0.2.2` release contains 33; the development
+preview adds `creator-youtube-local-production`.
 
 Use [Choose a Skillset](Choose-a-Skillset) for decision guidance and [Bundle Briefs](Bundle-Briefs) for role-based bundle details.
 
@@ -10,7 +12,7 @@ Use [Choose a Skillset](Choose-a-Skillset) for decision guidance and [Bundle Bri
 |---|---|---:|---|
 | `agentops-evaluation` | Skill and bundle evaluation workflows for benchmark design, scenario tests, before/after reports, prompt regression, scoring, and context overhead review. | 9 | `docs-research` |
 | `ai-transformation-governance` | Executive AI transformation workflows for use-case portfolios, pilot selection, AI risk, vendor evaluation, governance, adoption, and pilot-to-scale roadmaps. | 11 | `docs-research` |
-| `all` | Install every skill and all MCP presets. | 166 | `docs-research`, `browser-qa`, `full` |
+| `all` | Install every skill and all MCP presets. | 167 | `docs-research`, `browser-qa`, `full` |
 | `analytics-finance` | Read-first analytics and finance workflows for KPI narratives, variance commentary, close checklists, metric definitions, data quality, and reviewed reporting. | 8 | `docs-research` |
 | `backend-api` | Backend and API design workflows for API contracts, database schemas, auth flows, service boundaries, error contracts, rate limits, API docs, and backend test plans. | 11 | `docs-research` |
 | `business-analysis` | Business analysis workflows for guided discovery, BRDs, stakeholder requirements, scope, process impacts, traceability, validation, and implementation-ready handoff. | 11 | `docs-research` |
@@ -22,6 +24,7 @@ Use [Choose a Skillset](Choose-a-Skillset) for decision guidance and [Bundle Bri
 | `creator-content-engine` | Creator content workflows for content pillars, short-form hooks, video scripts, thumbnail/title briefs, captions, calendars, repurposing, newsletters, podcasts, and publishing checks. | 16 | `docs-research` |
 | `creator-monetization` | Creator monetization workflows for offer ladders, owned-product launches, pricing, merch margin review, memberships, paid communities, affiliates, dashboards, and validation. | 25 | `docs-research` |
 | `creator-reputation-risk` | Creator reputation risk workflows for sponsored disclosure checks, AI labeling, rights and copyright risk, platform-policy uncertainty, brand safety, controversy response briefs, and hold/revise/go recommendations. | 14 | `docs-research` |
+| `creator-youtube-local-production` | Human-reviewed local YouTube production workflows for topic backlogs, narrated explainers, FFMPEG assembly, export validation, and publishing QA. | 13 | `docs-research` |
 | `data-analytics-bi` | Data analytics and BI workflows for metric definitions, dashboard specs, cohort, funnel, retention, SQL analysis plans, experiment readouts, and analytics instrumentation. | 13 | `docs-research` |
 | `devops-cloud-release` | DevOps and release workflows for deployment plans, CI workflows, containerization, environment config, rollback, cloud cost, production readiness, and release gates. | 11 | `docs-research` |
 | `engineering-delivery` | Engineering workflow support for issue planning, PR review, regression checks, release risk, QA, and launch readiness. | 8 | `docs-research` |
