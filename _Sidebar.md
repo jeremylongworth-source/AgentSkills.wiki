@@ -1,41 +1,38 @@
-## AgentSkills Wiki
+## Start
 
 - [Home](Home)
-- [v0.2.2 Release](Release-v0.2.2)
-- [v0.2.1 Release](Release-v0.2.1)
-- [v0.2.0 Release](Release-v0.2.0)
 - [Getting Started](Getting-Started)
 - [Choose a Skillset](Choose-a-Skillset)
 - [Skillset Catalog](Skillset-Catalog)
-- [Bundle Briefs](Bundle-Briefs)
-- [Evaluation Proof Layer](Evaluation-Proof-Layer)
-- [Glossary](Glossary)
+- [Sponsor AgentSkills](https://github.com/sponsors/jeremylongworth-source)
 
-## Workflow Families
-
-- [Creator Workflows](Creator-Workflows)
-- [Executive and Operator Workflows](Executive-and-Operator-Workflows)
-- [Engineering, Technical, and Data Workflows](Engineering-Technical-and-Data-Workflows)
-- [Security and Governance](Security-and-Governance)
-
-## Install and Setup
+## Set up your host
 
 - [Host Setup](Host-Setup)
 - [Compatibility Matrix](Compatibility-Matrix)
 - [MCP Presets](MCP-Presets)
 - [Troubleshooting](Troubleshooting)
 
-## Create and Maintain
+## Explore workflows
+
+- [Engineering, Technical, and Data](Engineering-Technical-and-Data-Workflows)
+- [Creator Workflows](Creator-Workflows)
+- [Executive and Operator Workflows](Executive-and-Operator-Workflows)
+- [Security and Governance](Security-and-Governance)
+- [Bundle Briefs](Bundle-Briefs)
+
+## Author and validate
 
 - [Authoring Skills](Authoring-Skills)
 - [Authoring Bundles](Authoring-Bundles)
 - [Portability](Portability)
+- [Evaluation Proof Layer](Evaluation-Proof-Layer)
 - [Validation and Release](Validation-and-Release)
+- [Glossary](Glossary)
 
-## Repository
+## Releases
 
-- [Current default branch](https://github.com/jeremylongworth-source/AgentSkills/tree/main)
-- [Published v0.2.2](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2)
-- [Skills](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skills)
-- [Skillsets](https://github.com/jeremylongworth-source/AgentSkills/tree/main/skillsets)
-- [Docs](https://github.com/jeremylongworth-source/AgentSkills/tree/main/docs)
+- [v0.2.2](Release-v0.2.2)
+- [v0.2.1](Release-v0.2.1)
+- [v0.2.0](Release-v0.2.0)
+- [GitHub repository](https://github.com/jeremylongworth-source/AgentSkills)
